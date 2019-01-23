@@ -1,6 +1,8 @@
 如果你是从3.1.0及以下版本跟新上来的，那么你应该还记得我曾经预留了一个预览图的 `#old` 方法：
+
 ![](https://view.moezx.cc/images/2019/01/23/Capture.png)
-不过很抱歉，在3.1.1版中我将原来使用的预览图插件 [baguetteBox.js](https://feimosi.github.io/baguetteBox.js/) 更换为了 [fancybox](https://fancyapps.com/fancybox/3/)，二者不能共存，且原有的 `[![图片标题](../example.th.png)](../example.png)` 写法在 fancybox 下使用非常不方便，所以只能做出了不再兼容以上方法的决定。
+
+不过很抱歉，在3.1.1版中，我将原来使用的预览图插件 [baguetteBox.js](https://feimosi.github.io/baguetteBox.js/) 更换为了 [fancybox](https://fancyapps.com/fancybox/3/)，二者不能共存，且原有的 `[![图片标题](../example.th.png)](../example.png)` 写法在 fancybox 下使用非常不方便，所以只能做出了不再兼容以上方法的决定。
 
 在新版本主题中，自行构造了一段插图标签：
 
