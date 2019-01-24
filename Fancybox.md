@@ -4,6 +4,14 @@
 
 alt：图片标题；url：原图链接；th_url：缩略图链接。在指定了缩略图链接的时候，页面上优先显示缩略图，点击查看原图。
 
+举个🌰：
+
+```markdown
+!{image 1}(https://view.moezx.cc/images/2019/01/19/TVKDX147_006.png)[https://view.moezx.cc/images/2019/01/19/TVKDX147_006.th.png]
+
+!{image 2}(https://view.moezx.cc/images/2018/01/15/PID50489279by.jpg)
+```
+
 **注意：**这不是标准的 Markdown 语法，如果为了文章将来的兼容性，你很介意这一点，那么可以改用 fancybox 定义的标准 html 标签：
 ```html
 <a data-fancybox="gallery" href="big_1.jpg"><img src="small_1.jpg"></a>
