@@ -24,4 +24,4 @@ alt：图片标题；url：原图链接；th_url：缩略图链接。在指定�
 
 ![](https://view.moezx.cc/images/2019/01/23/Capture.png)
 
-不过很抱歉，在3.1.1版中，我将原来使用的预览图插件 [baguetteBox.js](https://feimosi.github.io/baguetteBox.js/) 更换为了 [fancybox](https://fancyapps.com/fancybox/3/)，原有的 `[![图片标题](../example.th.png)](../example.png)` 写法在 fancybox 下使用非常不方便，所以只能做出了不再兼容以上方法的决定。对于使用原有 `[![图片标题](../example.th.png)](../example.png)` 写法的图片，有两个解决方案：①逐一修改原有标签；②后台界面中提供了一个是否启用 baguetteBox 的选项，启用后可兼容原版。
+不过很抱歉，在3.1.1版中，我将原来使用的预览图插件 [baguetteBox.js](https://feimosi.github.io/baguetteBox.js/) 更换为了 [fancybox](https://fancyapps.com/fancybox/3/)，原有的 `[![图片标题](../example.th.png)](../example.png)` 写法在 fancybox 下使用非常不方便，所以只能做出了放弃以上方法的决定。对于使用原有 `[![图片标题](../example.th.png)](../example.png)` 写法的图片，有两个解决方案：①逐一修改原有标签；②后台界面中提供了一个是否启用 baguetteBox 的选项，启用后可兼容原版。
