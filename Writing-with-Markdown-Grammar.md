@@ -1,6 +1,7 @@
 这是[主题正文演示](https://sakura.2heng.xin/2018/05/25/markdown/)的源码，注意部分地方不是标准的 Markdown 语法，可酌情使用。WordPress 原生对 markdown 不是太友好，建议借助 [WP Editor.md](https://wordpress.org/plugins/wp-editormd/) 插件在 WordPress 上使用 Markdwon 语法写作。
 
-```markdown
+<pre>
+<code>
 [toc][begin]B[/begin]igger data and more intelligent algorithms are being processed and analyzed faster in an API-enabled, open source environment. J.P. Morgan is committed to understanding how this technology-driven landscape could differentiate your stock, sector, portfolio, and asset class strategies.[Here](https://www.jpmorgan.com/global/research/machine-learning), J.P. Morgan summarizes key research in machine learning, big data and artificial intelligence, highlighting exciting trends that impact the financial community.
 
 ---
@@ -285,4 +286,6 @@ print(lin_reg_model.predict(X_new)) # outputs [[ 5.96242338]]
 ## H2
 ### H3
 #### H4
-```
+
+</code>
+</pre>
