@@ -1,4 +1,4 @@
-这是[主题正文演示](https://sakura.2heng.xin/2018/05/25/markdown/)的源码，注意部分地方不是标准的 Markdown 语法，可酌情使用。WordPress 原生对 markdown 不是太友好，建议借助 [WP Editor.md](https://wordpress.org/plugins/wp-editormd/) 插件在 WordPress 上使用 Markdwon 语法写作。
+这是[主题正文演示](https://sakura.2heng.xin/2018/05/25/markdown/)的源码，注意部分地方不是标准的 Markdown 语法，可酌情使用。WordPress 原生对 markdown 不是太友好，建议借助 [WP Editor.md](https://wordpress.org/plugins/wp-editormd/) 插件在 WordPress 上使用 Markdwon 语法写作，更多 Markdown 语法可参考[《Markdown 编辑器语法指南》](https://segmentfault.com/markdown)
 
 <pre>
 <code>
