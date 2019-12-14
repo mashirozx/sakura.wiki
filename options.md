@@ -43,7 +43,9 @@ python manifest.py
 # 如果也安装了 Python 2，需要指定 Python 版本：
 python3 manifest.py
 ```
-之后根据提示操作即可，程序会生成封面图，并且`manifest.json`会上传至WordPress后台存入数据库  
+之后根据提示操作即可，程序会生成封面图，并且`manifest.json`会上传至WordPress后台存入数据库。  
+
+rest api url 示例：https://sakura.2heng.xin/wp-json/sakura/v1/database/update
 
 `manifest.json` 存入WordPress数据库后，将 `manifest` 整个文件夹上传至你的cdn，并在 `后台-Sakura主题设置-CDN-封面图图片库` 处填写url，最后**不用**加斜杠  
 
