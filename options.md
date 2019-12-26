@@ -19,19 +19,19 @@
 ### 安装依赖
 安装 Python： <https://docs.python.org/zh-cn/3.7/using/index.html>  
 
-安装 PIL、requests：
+安装 PIL：
 ```bash
 # Linux/Mac Terminal
-pip install Pillow requests
+pip install Pillow
 # 如果也安装了 Python 2，需要指定 pip 版本：
-pip3 install Pillow requests
+pip3 install Pillow
 
 # Windows Powershell 或者 CMD
-pip install Pillow requests
+pip install Pillow
 # 如果也安装了 Python 2，需要指定 pip 版本：
-pip3 install Pillow requests
+pip3 install Pillow
 # 如果提示权限不足（[WinError 5] Access is denied），请运行：
-pip install Pillow requests --user
+pip install Pillow --user
 ```
 ### 运行
 把图片文件放到 `gallary` 目录，Windows 可直接双击 manifest.py，或者和其他操作系统一样，在 Terminal、Powershell、CMD 中运行：
@@ -43,10 +43,8 @@ python manifest.py
 # 如果也安装了 Python 2，需要指定 Python 版本：
 python3 manifest.py
 ```
-之后根据提示操作即可，程序会生成封面图，并且`manifest.json`会上传至WordPress后台存入数据库。  
+~~之后根据提示操作即可，程序会生成封面图，并且`manifest.json`会上传至WordPress后台存入数据库~~。v3.3.5更新为后端获取`manifest.json`，在在 `后台-Sakura主题设置-CDN-封面图图片库` 处填写url并保存好后，点击更新会将`manifest.json` 存入WordPress数据库    
 
-rest api url 示例：https://sakura.2heng.xin/wp-json/sakura/v1/database/update
+将 `manifest` 整个文件夹上传至你的cdn，并在 `后台-Sakura主题设置-CDN-封面图图片库` 处填写url并保存，最后**不用**加斜杠  
 
-`manifest.json` 存入WordPress数据库后，将 `manifest` 整个文件夹上传至你的cdn，并在 `后台-Sakura主题设置-CDN-封面图图片库` 处填写url，最后**不用**加斜杠  
-
-*eg.* manifest的地址是 `https://cdn.jsdelivr.net/gh/mashirozx/sakura@3.3.3/manifest/`，只需在后台填写 `https://cdn.jsdelivr.net/gh/mashirozx/sakura@3.3.3`
+eg. manifest的地址是 `https://cdn.jsdelivr.net/gh/mashirozx/sakura@3.3.3/manifest/`，只需在后台填写 `https://cdn.jsdelivr.net/gh/mashirozx/sakura@3.3.3`
