@@ -52,7 +52,7 @@ python3 manifest.py
 
 eg. manifest的地址是 `https://cdn.jsdelivr.net/gh/mashirozx/sakura@3.3.3/manifest/`，只需在后台填写 `https://cdn.jsdelivr.net/gh/mashirozx/sakura@3.3.3`
 
-现代浏览器基本都支持Webp，如遇不支持的浏览器，api会自动返回原图片  
+现代浏览器基本都支持Webp，如遇不支持的浏览器，api会自动返回压缩后的普通图片  
 
 ## 内置原图随机图  
 主题内建api，将图片放入 `主题目录/manifest/gallery/` 文件夹下，访问 rest-api url 会返回原图片  
